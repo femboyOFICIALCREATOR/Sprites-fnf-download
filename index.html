@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FNF Assets Repository</title>
+    <style>
+        body { 
+            background-color: #121212; 
+            color: white; 
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* Contenedor maestro que ordena las tarjetas */
+        .grid-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        .tarjeta {
+            background: #252525;
+            border: 3px solid #ff4444;
+            border-radius: 15px;
+            width: 280px; /* Tamaño fijo para que no bailen */
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+        }
+
+        .preview-box {
+            display: flex;
+            align-items: center;
+            background: #1a1a1a;
+            border-radius: 10px;
+            padding: 8px;
+            margin-bottom: 15px;
+            height: 110px; /* Altura fija para que todas las cajas sean iguales */
+        }
+
+        /* EL ARREGLO MAESTRO: Esto achica CUALQUIER imagen en la tarjeta */
+        .tarjeta img {
+            width: 90px !important;
+            height: 90px !important;
+            object-fit: contain;
+            background: #000;
+            border-radius: 5px;
+            flex-shrink: 0; /* Evita que la imagen se aplaste */
+        }
+
+        .xml-name {
+            margin-left: 10px;
+            font-size: 12px;
+            color: #00fbff;
+            font-weight: bold;
+            word-break: break-all;
+            text-align: left;
+        }
+
+        .btn-download {
+            display: block;
+            background: #ff4444;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: 0.2s;
+        }
+
+        .btn-download:hover {
+            background: #ff6666;
+            transform: scale(1.05);
+        }
+
+        h1 { text-shadow: 2px 2px #ff4444; margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+
+    <h1>FNF ASSETS REPOSITORY</h1>
+
+    <div class="grid-container">
+
+        <div class="tarjeta">
+            <h2 style="color:#ff4444; font-size: 18px;">Boyfriend</h2>
+            <div class="preview-box">
+                <img src="sprites/BOYFRIEND.png">
+                <div class="xml-name">📄 BOYFRIEND.xml</div>
+            </div>
+            <a href="descargas/BOYFRIENDSPRITES.zip" class="btn-download" download>DESCARGAR</a>
+        </div>
+
+        <div class="tarjeta">
+            <h2 style="color:#ff4444; font-size: 18px;">Impostor</h2>
+            <div class="preview-box">
+                <img src="sprites/impostor.png">
+                <div class="xml-name">📄 impostor.xml</div>
+            </div>
+            <a href="descargas/impostor.zip" class="btn-download" download>DESCARGAR</a>
+        </div>
+
+        <div class="tarjeta">
+            <h2 style="color:#ff4444; font-size: 18px;">GF Dance</h2>
+            <div class="preview-box">
+                <img src="sprites/gfDanceTitle.png">
+                <div class="xml-name">📄 gfDanceTitle.xml</div>
+            </div>
+            <a href="descargas/gfDanceTitle.zip" class="btn-download" download>DESCARGAR</a>
+        </div>
+
+        <div class="tarjeta">
+            <h2 style="color:#ff4444; font-size: 18px;">Title Enter</h2>
+            <div class="preview-box">
+                <img src="sprites/titleEnter.png">
+                <div class="xml-name">📄 titleEnter.xml</div>
+            </div>
+            <a href="descargas/titleEnter.zip" class="btn-download" download>DESCARGAR</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
